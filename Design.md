@@ -7,9 +7,16 @@ Each servo has 3 wires:
 * PWM (`PWM`)
 * GND (`GND`)
 
-  
-
+List:
 * Main track servos L, R
+  * `TSL`
+    * `TSL|5V`
+    * `TSL|PWM`
+    * `TSL|GND`
+  * `TSR`
+    * `TSR|5V`
+    * `TSR|PWM`
+    * `TSR|GND`
 * Turntable servo
 * Boom servo
 * Jib servo
