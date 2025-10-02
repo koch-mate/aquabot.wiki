@@ -3,10 +3,11 @@ Wiring scheme
 ## Servos
 
 Each servo has 3 wires:
-* +5V
-* PWM
-* GND
+* +5V (`5V`)
+* PWM (`PWM`)
+* GND (`GND`)
 
+  
 
 * Main track servos L, R
 * Turntable servo
