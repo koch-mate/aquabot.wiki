@@ -3,10 +3,23 @@
 Names are constructed from the prefix of the unit, reference to location/orientation, a pipe and the pin name: `<prefix><location><sub-location><sub-sub-location>...|<pin>`. 
 For example `SE` + `M` + `L` + `|` + `GND` = `SEML|GND` where `SE` means servo, `M` refers to main, `L` is left and the pin is `GND`.
 
+Prefix names: 
+* `SE`: servo
+* `SW`: switch
+* `US`: ultrasonic sensor
+* `LE`: LED
+* `DI`: display
+* `CA`: camera
+
+# List of electric components
+
+
+
+
 
 ## Servos
 
-Each servo has 3 wires:
+Each digital servo has 3 wires:
 * +5V (`5V`)
 * PWM (`PWM`)
 * GND (`GND`)
