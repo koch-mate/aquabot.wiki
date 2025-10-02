@@ -1,4 +1,8 @@
-Wiring scheme
+# Naming conventions 
+
+Names are constructed from the prefix of the unit, reference to location/orientation, a pipe and the pin name: `<prefix><location><sub-location><sub-sub-location>...|<pin>`. 
+For example `SE` + `M` + `L` + `|` + `GND` = `SEML|GND` where `SE` means servo, `M` refers to main, `L` is left and the pin is `GND`.
+
 
 ## Servos
 
@@ -9,17 +13,17 @@ Each servo has 3 wires:
 
 List:
 * Main track servos L, R
-  * `TSL`
-    * `TSL|5V`
-    * `TSL|PWM`
-    * `TSL|GND`
-  * `TSR`
-    * `TSR|5V`
-    * `TSR|PWM`
-    * `TSR|GND`
+  * `SEML`
+    * `SEML|5V`, `SEML|PWM`, `SEML|GND`
+  * `SEMR`
+    * `SEMR|5V`, `SEMR|PWM`, `SEMR|GND`
 * Turntable servo
+  * `SET`
+    * `SET|5V`, `SET|PWM`, `SET|GND`
 * Boom servo
+  * `SEB`
 * Jib servo
+  * `SEJ`
 
 ## Sensors
 
