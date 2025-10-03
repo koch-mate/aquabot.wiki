@@ -44,6 +44,8 @@ List:
 
 Pins: `NC`, `NO`, `C`
 
+<img width="743" height="446" alt="image" src="https://github.com/user-attachments/assets/562c1ce6-a662-4ff1-8556-086e1e9bfe15" />
+
 * Turntable switches CW, CCW
   * `SWTCW`
   * `SWTCCW`
