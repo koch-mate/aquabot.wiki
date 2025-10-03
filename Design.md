@@ -43,19 +43,26 @@ List:
 ### Switches
 
 * Turntable switches CW, CCW
+  * `SWTCW`
+  * `SWTCCW`
 * Boom switch
+  * `SWB`
 * Jib switch
+  * `SWJ`
 
 ### Ultrasonic
 
 * Front, rear ultrasonic sensors
+  * `USF`, `USR`
 
 ### Other
 
 ## Lights
 
 * Front, rear LEDs
+  * `LEF`, 'LEL`
 
 ## Displays
 
 * Main display
+  * `DIM`
