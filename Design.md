@@ -42,6 +42,8 @@ List:
 
 ### Switches
 
+Pins: `NC`, `NO`, `C`
+
 * Turntable switches CW, CCW
   * `SWTCW`
   * `SWTCCW`
