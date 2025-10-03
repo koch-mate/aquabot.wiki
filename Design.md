@@ -1,3 +1,5 @@
+# Connections
+
 | RPi port | SwitchBoard port | Connection |
 | -------- | ---------------- | ---------- |
 |          | `SW0`            | `SWB`      |
