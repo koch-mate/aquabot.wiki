@@ -1,7 +1,15 @@
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+| RPi port | SwitchBoard port | Connection |
+| -------- | ---------------- | ---------- |
+|          | `SW0`            | `SWB`      |
+|          | `SW1`            | `SWTCW`    |
+|          | `SW2`            | `SWTCCW`   |
+|          | `SW3`            |            |
+|          | `SW4`            |            |
+|          | `LED0`           | `LEF`      |
+|          | `LED1`           | `LER`      |
+|          | `LED2`           |            |
+|          | `LED3`           |            |
+|          | `LED4`           |            |
 
 # Naming conventions 
 
