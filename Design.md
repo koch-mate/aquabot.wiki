@@ -1,3 +1,8 @@
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
+
 # Naming conventions 
 
 Names are constructed from the prefix of the unit, reference to location/orientation, a pipe and the pin name: `<prefix><location><sub-location><sub-sub-location>...|<pin>`. 
