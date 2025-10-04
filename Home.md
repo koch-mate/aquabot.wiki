@@ -1,3 +1,3 @@
 
-[Electrical design](Electrical design)
+[Electrical design](Electrical-design)
 
