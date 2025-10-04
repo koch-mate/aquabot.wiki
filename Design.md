@@ -2,16 +2,20 @@
 
 | RPi port | SwitchBoard port | Connection |
 | -------- | ---------------- | ---------- |
-|          | `SW0`            | `SWB`      |
-|          | `SW1`            | `SWTCW`    |
-|          | `SW2`            | `SWTCCW`   |
+| 7 - `GPIO4`         | `SW0`            | `SWB`      |
+| 11 - `GPIO17`         | `SW1`            | `SWTCW`    |
+| 13 - `GPIO27`         | `SW2`            | `SWTCCW`   |
 |          | `SW3`            |            |
 |          | `SW4`            |            |
-|          | `LED0`           | `LEF`      |
-|          | `LED1`           | `LER`      |
+| 16 - `GPIO23`         | `LED0`           | `LEF`      |
+| 18 - `GPIO24`         | `LED1`           | `LER`      |
 |          | `LED2`           |            |
 |          | `LED3`           |            |
 |          | `LED4`           |            |
+
+
+![](https://i.sstatic.net/yHddo.png)
+
 
 # Naming conventions 
 
