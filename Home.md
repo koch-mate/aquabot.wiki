@@ -1,5 +1,3 @@
-Welcome to the aquabot wiki!
 
-
-[Design](Design)
+[Design](Electrical design)
 
