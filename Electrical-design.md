@@ -78,6 +78,9 @@ Pins: `NC`, `NO`, `C`
 * Front, rear ultrasonic sensors
   * `USF`, `USR`
 
+<img width="774" height="458" alt="image" src="https://github.com/user-attachments/assets/ccd9f5b2-8cd8-4b82-a38d-849a3e24b6ec" />
+
+
 ### Other
 
 ## Lights
