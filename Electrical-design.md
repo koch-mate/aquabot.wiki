@@ -86,7 +86,7 @@ Pins: `NC`, `NO`, `C`
 ## Lights
 
 * Front, rear LEDs
-  * `LEF`, 'LEL`
+  * `LEF`, `LEL`
 
 ## Displays
 
