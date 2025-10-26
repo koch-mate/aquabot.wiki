@@ -9,4 +9,5 @@
 
 `$ sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev`
 
+`python3-rpi-lgpio` needs to be used instead of `rpi-gpio` which is deprecated.
 
