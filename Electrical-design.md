@@ -7,8 +7,8 @@
 | 13 - `GPIO27`         | `SW2`            | `SWTCCW`   |       |
 |          | `SW3`            |            |       |
 |          | `SW4`            |            |       |
-| 16 - `GPIO23`         | `LED0`           | `LEF`      |       |
-| 18 - `GPIO24`         | `LED1`           | `LER`      |       |
+| 16 - `GPIO23`         | `LED0`           | `LEF`      | PASS      |
+| 18 - `GPIO24`         | `LED1`           | `LER`      | PASS      |
 |          | `LED2`           |            |       |
 |          | `LED3`           |            |       |
 |          | `LED4`           |            |       |
