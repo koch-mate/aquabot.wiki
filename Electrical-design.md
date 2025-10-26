@@ -63,7 +63,7 @@ List:
 
 Pins: `NC`, `NO`, `C`
 
-<img width="743" height="446" alt="image" src="https://github.com/user-attachments/assets/562c1ce6-a662-4ff1-8556-086e1e9bfe15" />
+<img width="883" height="354" alt="image" src="https://github.com/user-attachments/assets/8da87a43-a322-474e-939f-1b559875c1ef" />
 
 * Turntable switches CW, CCW
   * `SWTCW`
@@ -78,7 +78,7 @@ Pins: `NC`, `NO`, `C`
 * Front, rear ultrasonic sensors
   * `USF`, `USR`
 
-<img width="774" height="458" alt="image" src="https://github.com/user-attachments/assets/ccd9f5b2-8cd8-4b82-a38d-849a3e24b6ec" />
+<img width="680" height="399" alt="image" src="https://github.com/user-attachments/assets/d536e9b1-67bf-4cc0-a50d-0484092c0e9b" />
 
 
 ### Other
